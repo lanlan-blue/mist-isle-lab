@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#101731" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>雾岛研究所 · Mist Isle Lab</title>
+    <meta
+      name="description"
+      content="一款中文像素风科研生存游戏。十二周、九种结局，和一只想当第一作者的猫。"
+    />
+    <meta property="og:image" content="https://lanlan-blue.github.io/mist-isle-lab/art/isle.webp" />
+    <link rel="icon" href="art/signal.svg" />
+    <link
+      rel="preload"
+      as="font"
+      href="fonts/fusion-pixel-12px-proportional-zh_hans.ttf.woff2"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="engine.js"></script>
+    <script defer src="sound.js"></script>
+    <script defer src="game.js"></script>
+  </head>
+  <body class="title">
+    <div class="sky" aria-hidden="true"></div>
+    <header>
+      <button class="station" data-do="home" title="回到标题画面">
+        <img src="art/signal.svg" alt="" /> FM 91.7
+      </button>
+      <div class="tools">
+        <button data-do="help" aria-label="玩法说明" title="玩法说明">
+          <svg viewBox="0 0 24 24">
+            <path d="M5 5h3V2h8v3h3v7h-3v3h-3v2h-3v-5h4V9h2V6H8v3H5zM10 19h4v3h-4z" />
+          </svg>
+        </button>
+        <button
+          id="audio"
+          data-do="audio"
+          aria-pressed="false"
+          aria-label="游戏声音"
+          title="开启音乐和音效"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M2 9h4V7h3V5h3v14H9v-2H6v-2H2z" />
+            <path
+              class="off"
+              d="M14 8h2v2h2v2h-2v2h-2v2h2v-2h2v-2h2v2h2v2h-2v-2h-2v-2h2v-2h2V8h-2v2h-2v2h-2v-2h-2z"
+            />
+            <path class="on" d="M15 9h2v6h-2zM18 6h2v2h2v8h-2v2h-2v-3h2V9h-2z" />
+          </svg>
+        </button>
+        <button data-do="full" aria-label="切换全屏" title="切换全屏">
+          <svg viewBox="0 0 24 24">
+            <path d="M2 2h8v3H5v5H2zM14 2h8v8h-3V5h-5zM2 14h3v5h5v3H2zM19 14h3v8h-8v-3h5z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main tabindex="-1"><noscript>请启用 JavaScript 接收岛上信号。</noscript></main>
+    <dialog aria-labelledby="heading"><section></section></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
